@@ -1,0 +1,13 @@
+secrets*/
+!.keep
+*.tmp
+
+.mypy_cache/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+.coverage
+.tox/
+.idea/
+
+.git

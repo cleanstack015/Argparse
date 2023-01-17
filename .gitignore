@@ -5,7 +5,6 @@ secrets*/
 /public/
 
 requirements.txt
-.venv/
 dist/
 build/
 *.egg-info/
